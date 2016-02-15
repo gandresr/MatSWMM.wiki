@@ -125,6 +125,44 @@
 > % settings: vector with the values of the settings
 > ```
 
+#### run_simulation
+
+> This MatSWMM function runs a SWMM simulation
+
+> ```matlab
+> [e, d] = swmm.run_simulation(p)
+
+> % p: path to the input file
+> % e: vector of errors
+> % e(1) run-off | e(2) flow rounting | e(3) water quality
+> % d: duration in seconds of the simulation
+> ```
+
+#### initialize
+
+> This MatSWMM function simplifies the initialization process of SWMM using two functions {open, start}
+
+> ```matlab
+> swmm.initialize(p)
+
+> % p: path to the input file
+> ```
+
+#### save_results
+
+> This MatSWMM function saves all the results of the simulation in csv files, organized in 4 folders in the workspace directory. The folders are related to the type of objects (Link, Node, Subcatch). A folder called 'Time' with information of the step size is alse saved.
+
+> ```matla
+> swmm.save_results
+> ```
+
+#### finish
+
+> This MatSWMM function compacts the _close_ and _end_ functionalities
+
+> ```matlab
+> swmm.finish
+> ```
 
 ## Python
 
