@@ -2,6 +2,10 @@
 
 ## Resources
 
+* [Introduction](https://github.com/water-systems/MatSWMM/wiki/Introduction)
+* [Functionalities](https://github.com/water-systems/MatSWMM/wiki/Functionalities)
+* [Examples](https://github.com/water-systems/MatSWMM/wiki/Examples)
+
 ## Platform support
 
 ## Installing
