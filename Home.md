@@ -24,9 +24,9 @@ This is a python module with basic functions to compute cosimulation processes w
 >3. Save the "swmm.dll" and the "swmm.h" files in the "SWMM Matlab" folder.
 >4. Create a SWMM object to use the functionalities
 
->```matlab
-swmm = SWMM;
->´´´
+> ```matlab
+> swmm = SWMM;
+> ´´´
 
 >5. Check the example file, run it and learn its structure to develop a new project with SWMM for Matlab.
 
