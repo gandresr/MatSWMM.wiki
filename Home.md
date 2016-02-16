@@ -26,7 +26,7 @@ This is a python module with basic functions to compute cosimulation processes w
 
 > ```matlab
 > swmm = SWMM;
-> ´´´
+> ```
 
 >5. Check the example file, run it and learn its structure to develop a new project with SWMM for Matlab.
 
