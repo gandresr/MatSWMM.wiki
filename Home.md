@@ -22,8 +22,7 @@ This is a python module with basic functions to compute cosimulation processes w
 1. Download swmm.py and swmm.dll (Be careful saving the files, both have to be saved in the same folder)
 2. Import swmm.py 
 
-```
-#!python
+```python
 
 import swmm
 # Or import everything directly
