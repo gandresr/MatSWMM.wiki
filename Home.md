@@ -6,7 +6,7 @@
 * [Functionalities](https://github.com/water-systems/MatSWMM/wiki/Functionalities)
 * [Examples](https://github.com/water-systems/MatSWMM/wiki/Examples)
 
-# Python SWMM module #
+## Python SWMM module
 
 ### What is this repository for? ###
 
