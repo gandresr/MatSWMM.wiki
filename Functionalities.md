@@ -178,7 +178,9 @@
 > This MatSWMM function retrieves the results of an specific type of object after the simulation.
 
 > Compatible attributes with Subcatchments: PRECIPITATION, RUNOFF
+
 > Compatible attributes with Nodes: INFLOW, FLOODING, DEPTH, VOLUME
+
 > Compatible attributes with Links: FLOW, DEPTH, VOLUME, CAPACITY
 
 > ```matlab
@@ -188,6 +190,41 @@
 > % attr: constant related to the attribute of the requested object
 > % t: vector with time in hours
 > % val: vector with the requested data
+> ```
+
+#### get_time
+
+> This MatSWMM function returns the current hour of the simulation
+
+> ```matlab
+> t = swmm.get_time
+> % t: current time of the simulation in hours
+> ```
+
+#### get
+
+> This MatSWMM function returns the value of an attribute of an object, during the simulation
+
+> ```matlab
+> val = swmm.get(id, attr, un)
+
+> % id: ID of the object, as saved in SWMM
+> % attr: constant related to the attribute of the object
+> % un: constant related to the units of the attribute that is going to be retrieved
+> % val: value of the attribute being sought
+> ```
+
+#### get_incidence_matrix
+
+> This MatSWMM function returns the graph representation of the network
+
+> ```matlab
+> [I, nodes, links] = swmm.get_incidence_matrix(p)
+
+> % p: path to the input file .inp
+> % I: incidence matrix
+> % nodes: ordered list of nodes related to the rows of I
+> % links: ordered list of links related to the columns of I
 > ```
 
 
