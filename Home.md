@@ -4,6 +4,7 @@
 
 * [Introduction](https://github.com/water-systems/MatSWMM/wiki/Introduction)
 * [Functionalities](https://github.com/water-systems/MatSWMM/wiki/Functionalities)
+* [Constants](https://github.com/water-systems/MatSWMM/wiki/Constants)
 * [Examples](https://github.com/water-systems/MatSWMM/wiki/Examples)
 
 ## What is this repository for?
