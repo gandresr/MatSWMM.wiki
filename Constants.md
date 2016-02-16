@@ -14,9 +14,9 @@
 |AREA       |LINK_AREA       |                 |              |             |
 |IMPERV     |                |                 |              |             |
 |WIDTH      |                |                 |              |             |
-|SLOPE      |                |                 |              |             |
-|OUTLET     |                |                 |              |             |
-|FROM_NODE  |                |                 |              |             |
-|TO_NODE    |                |                 |              |             |
+|SLOPE
+|OUTLET
+|FROM_NODE
+|TO_NODE
 
 
