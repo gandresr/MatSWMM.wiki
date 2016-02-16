@@ -43,6 +43,12 @@ This is an open source toolbox with basic functions to compute cosimulation proc
 >* You got set up! If you need help read the documentation of the module and its functions
 >* Try the demo - example.py
 
+##### MatSWMM for LabVIEW
+
+> 1. Download all the files from the [LabVIEW module folder](https://github.com/water-systems/MatSWMM/tree/master/MatSWMM%205.1.009/LabVIEW%20module/x64), (if your system is Win32 download the [appropiate DLL](https://github.com/water-systems/MatSWMM/blob/master/MatSWMM%205.1.009/LabVIEW%20module/x86/swmm5.dll)`` for your system and replace the one that you downloaded before with it. 
+> 2. Open the SWMM_toolkit project file and check the functionalities that are available.
+> 3. That's all, with the downloaded files you can now run a the _example.vi_ file.
+
 ### Who do I talk to? ###
 
 If you have any doubt or you want to fork the repo for new DLL functions, please send an email to:
