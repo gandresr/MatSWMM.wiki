@@ -6,9 +6,7 @@
 * [Functionalities](https://github.com/water-systems/MatSWMM/wiki/Functionalities)
 * [Examples](https://github.com/water-systems/MatSWMM/wiki/Examples)
 
-## Python SWMM module
-
-### What is this repository for? ###
+## What is this repository for?
 
 * Project:  SWMM 5.1 Python Toolbox
 * Version:  0.0.1
@@ -17,7 +15,9 @@
 
 This is a python module with basic functions to compute cosimulation processes with SWMM. The main goal of this module is to allow its users to design optimization models and real time control systems, for drainage systems (e.g. It can be used to link SWMM with ArcGIS).
 
-### How do I get set up? ###
+### How do I get set up?
+
+### Python SWMM module
 
 1. Download swmm.py and swmm.dll (Be careful saving the files, both have to be saved in the same folder)
 2. Import swmm.py 
