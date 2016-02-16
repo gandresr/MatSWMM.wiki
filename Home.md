@@ -17,10 +17,11 @@ This is a python module with basic functions to compute cosimulation processes w
 
 ### How do I get set up?
 
-### Python SWMM module
+#### Python SWMM module
 
 1. Download swmm.py and swmm.dll (Be careful saving the files, both have to be saved in the same folder)
 2. Import swmm.py 
+
 ```
 #!python
 
