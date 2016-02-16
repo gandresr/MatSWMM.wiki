@@ -164,6 +164,34 @@
 > swmm.finish
 > ```
 
+#### total_flooding
+
+> This MatSWMM function calculates the total flooding in the Urban Drainage System, after a simulation
+
+> ```matlab
+> f = swmm.total_flooding
+> % f: total flooding [m^3/s]
+> ```
+
+#### read_results
+
+> This MatSWMM function retrieves the results of an specific type of object after the simulation.
+
+> Compatible attributes with Subcatchments: PRECIPITATION, RUNOFF
+> Compatible attributes with Nodes: INFLOW, FLOODING, DEPTH, VOLUME
+> Compatible attributes with Links: FLOW, DEPTH, VOLUME, CAPACITY
+
+> ```matlab
+> [t, val] = swmm.read_results(id, type, attr)
+
+> % id: IDs of the objects
+> % attr: constant related to the attribute of the requested object
+> % t: vector with time in hours
+> % val: vector with the requested data
+> ```
+
+
+
 ## Python
 
 ## LabVIEW
