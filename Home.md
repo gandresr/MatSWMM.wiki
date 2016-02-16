@@ -28,7 +28,7 @@ This is a python module with basic functions to compute cosimulation processes w
 > swmm = SWMM;
 > ```
 
-* Check the example file, run it and learn its structure to develop a new project with SWMM for Matlab
+>* Check the example file, run it and learn its structure to develop a new project with SWMM for Matlab
 
 ##### MatSWMM for Python
 
@@ -41,8 +41,8 @@ This is a python module with basic functions to compute cosimulation processes w
 > # Or import everything directly
 > from swmm import *
 > ```
-* You got set up! If you need help read the documentation of the module and its functions
-* Try the demo - example.py
+>* You got set up! If you need help read the documentation of the module and its functions
+>* Try the demo - example.py
 
 ### Who do I talk to? ###
 
