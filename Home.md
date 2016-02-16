@@ -17,7 +17,17 @@ This is a python module with basic functions to compute cosimulation processes w
 
 ### How do I get set up?
 
-##### Python SWMM module
+##### MatSWMM for Matlab
+
+* Download the repo
+* Select your toolbox DLL depending on your Matlab architecture (32bits or 64bits)
+* Save the "swmm.dll" and the "swmm.h" files in the "SWMM Matlab" folder.
+* It is done! You can run SWMM from Matlab.
+
+Check the example file, run it and learn its structure to develop a new project with SWMM for Matlab.
+Read the documentation of each function for deep understanding.
+
+##### MatSWMM for Python
 
 > 1. Download swmm.py and swmm.dll (Be careful saving the files, both have to be saved in the same folder)
 > 2. Import swmm.py 
