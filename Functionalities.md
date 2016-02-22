@@ -125,6 +125,20 @@
 > % settings: vector with the values of the settings
 > ```
 
+#### modidfy_input
+> This MatSWMM function modifies a specific attribute from the
+> input file. Currently it is only compatible with the following
+> parameters:
+> INVERT (nodes), DEPTH (nodes, links)
+
+> ```matlab
+> swmm.modify_input(p, id, attr, val)
+
+> % p: path to the input file
+> % id: ID of the object that is going to be changed
+> % attr: constant related to the attribute of the objects that is going to be changed
+> % val: value of the attribute that is going to be changed
+
 #### run_simulation
 
 > This MatSWMM function runs a SWMM simulation
