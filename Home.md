@@ -12,6 +12,7 @@
 * Project:  MatSWMM
 * Version:  1.0
 * Date:     06/23/14
+* License:  GNU General Public License v3.0
 
 This is an open source toolbox with basic functions to compute cosimulation processes with SWMM. The main goal of this module is to allow its users to design optimization models and real time control systems, for drainage systems (e.g. it can be used to link SWMM with ArcGIS).
 
