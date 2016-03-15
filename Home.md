@@ -2,7 +2,7 @@
 
 ## Resources
 
-* [Introduction](https://github.com/water-systems/MatSWMM/wiki/Introduction)
+* [Overview](https://github.com/water-systems/MatSWMM/wiki/Overview)
 * [Functionalities](https://github.com/water-systems/MatSWMM/wiki/Functionalities)
 * [Constants](https://github.com/water-systems/MatSWMM/wiki/Constants)
 
