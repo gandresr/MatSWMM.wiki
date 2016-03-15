@@ -12,10 +12,10 @@ For the purpose of this manual, the complete explanation of the computational me
 
 ![SWMM algorithm](https://writelatex.s3.amazonaws.com/mygzdtgksvfn/uploads/216/4793278/1.png)
 
-* Open SWMM files: SWMM opens three files along the simulation, the input file _.inp_ that contains all the information about the model, the report file _.rpt_ which contains a status report of the results, and the output file _.out_ that is a binary file with the numerical results of a successful simulation.
-* Start simulation: the internal parameters of the program are initialized.
-* Run step: advances the simulation by one routing time step.
-* End subprocesses: all the computing systems and subprocesses of SWMM are ended.
-* Calculate mass balance error: at the end of a simulation SWMM calculates three errors based on the mass conservation principle, the runoff error, the flow routing error, and the quality routing error.
-* Write report: SWMM writes the information for the output and report files.
-* Close SWMM: the files used by SWMM are closed. The simulation is over.
+* **Open SWMM files**: SWMM opens three files along the simulation, the input file _.inp_ that contains all the information about the model, the report file _.rpt_ which contains a status report of the results, and the output file _.out_ that is a binary file with the numerical results of a successful simulation.
+* **Start simulation**: the internal parameters of the program are initialized.
+* **Run step**: advances the simulation by one routing time step.
+* **End subprocesses**: all the computing systems and subprocesses of SWMM are ended.
+* **Calculate mass balance error**: at the end of a simulation SWMM calculates three errors based on the mass conservation principle, the runoff error, the flow routing error, and the quality routing error.
+* **Write report**: SWMM writes the information for the output and report files.
+* **Close SWMM**: the files used by SWMM are closed. The simulation is over.
