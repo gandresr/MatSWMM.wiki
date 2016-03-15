@@ -19,3 +19,7 @@ For the purpose of this manual, the complete explanation of the computational me
 * **Calculate mass balance error**: at the end of a simulation SWMM calculates three errors based on the mass conservation principle, the runoff error, the flow routing error, and the quality routing error.
 * **Write report**: SWMM writes the information for the output and report files.
 * **Close SWMM**: the files used by SWMM are closed. The simulation is over.
+
+## How does MatSWMM work?
+
+MatSWMM has been created as an additional module of the SWMM computational engine in order to preserve the code integrity. It has been compiled as a DLL, so it can be compatible with C-based programming languages. Additionally, some of the DLL functions that were created by the US-EPA were reused. Taking this into consideration, in order to enhance the functionality of MatSWMM, following the style that has been used so far, you can download the original code of SWMM from the [SWMM Website](https://www.epa.gov/water-research/storm-water-management-model-swmm) and the toolbox C files from the [Toolbox Repository](https://github.com/water-systems/MatSWMM).
