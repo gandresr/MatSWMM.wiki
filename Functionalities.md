@@ -1,5 +1,3 @@
-## Matlab
-
 #### swmm_open
 > 
 > This SWMM function opens the files required to run a swmm simulation in Matlab
@@ -240,9 +238,3 @@
 > % nodes: ordered list of nodes related to the rows of I
 > % links: ordered list of links related to the columns of I
 > ```
-
-
-
-## Python
-
-## LabVIEW
