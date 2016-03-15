@@ -11,3 +11,11 @@ Furthermore, in order to make this tool scalable, it has been developed for thre
 For the purpose of this manual, the complete explanation of the computational methods and the base model used by SWMM is not going to be explained; it can be checked in the SWMM 5 User's Manual which is available on the [SWMM Website](https://goo.gl/YBD3Ss). However, it is important to note that SWMM is a phisically based, discrete-time simulation model which is based on principles of conservation of mass, energy, and momentum. As a discrete-time tool its algorithm finds _n_ solutions, for the flow routing problem in _n_ time intervals, for a time window and initial conditions defined by the user. With that in mind, it is possible to understand how SWMM makes its calculations checking the whole process; there are seven subprocesses which make up the  simulation algorithm as it is shown below.
 
 ![SWMM algorithm](https://writelatex.s3.amazonaws.com/mygzdtgksvfn/uploads/216/4793278/1.png)
+
+* Open SWMM files: SWMM opens three files along the simulation, the input file _.inp_ that contains all the information about the model, the report file _.rpt_ which contains a status report of the results, and the output file _.out_ that is a binary file with the numerical results of a successful simulation.
+* Start simulation: the internal parameters of the program are initialized.
+* Run step: advances the simulation by one routing time step.
+* End subprocesses: all the computing systems and subprocesses of SWMM are ended.
+* Calculate mass balance error: at the end of a simulation SWMM calculates three errors based on the mass conservation principle, the runoff error, the flow routing error, and the quality routing error.
+* Write report: SWMM writes the information for the output and report files.
+* Close SWMM: the files used by SWMM are closed. The simulation is over.
