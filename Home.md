@@ -2,6 +2,7 @@
 
 ## Resources
 
+* ### Check out our last [publication](http://www.sciencedirect.com/science/article/pii/S1364815216301451)
 * [Overview](https://github.com/water-systems/MatSWMM/wiki/Overview)
 * [Functionalities](https://github.com/water-systems/MatSWMM/wiki/Functionalities)
 * [Constants](https://github.com/water-systems/MatSWMM/wiki/Constants)
