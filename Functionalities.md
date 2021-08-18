@@ -162,7 +162,7 @@
 
 #### save_results
 
-> This MatSWMM function saves all the results of the simulation in csv files, organized in 4 folders in the workspace directory. The folders are related to the type of objects (Link, Node, Subcatch). A folder called 'Time' with information of the step size is alse saved.
+> This MatSWMM function saves all the results of the simulation in csv files, organized in 4 folders in the workspace directory. The folders are related to the type of objects (Link, Node, Subcatch). A folder called 'Time' with information of the step size is also saved.
 
 > ```matla
 > swmm.save_results
